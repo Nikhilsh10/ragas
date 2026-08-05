@@ -93,7 +93,7 @@ class RagasDSPyLM:
         Parameters
         ----------
         n : int
-            Number of recent calls to return.
+            Number of recent calls to return. If n <= 0, returns an empty list.
 
         Returns
         -------
