@@ -100,4 +100,6 @@ class RagasDSPyLM:
         List[Dict[str, Any]]
             Recent call history.
         """
+        if n <= 0:
+            return []
         return self.history[-n:]
